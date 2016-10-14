@@ -1,1 +1,1 @@
-Welcome to the Problem-Statement wiki!
+Welcome to the wiki!
