@@ -1,4 +1,3 @@
-# Updates
 ## Week 1 - Brandon Lee
 ### Problems
 
