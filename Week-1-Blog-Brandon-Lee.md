@@ -1,3 +1,5 @@
+# 10/14/16
+
 ### Problems
 
 * Communication was a bit rough as clients and students were using email for half of the week before switching to Slack.
