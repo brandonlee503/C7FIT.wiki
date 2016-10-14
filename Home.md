@@ -1,1 +1,3 @@
-Welcome to the wiki!
+Welcome to iOS-Capstone wiki!
+
+View our Progress here.
