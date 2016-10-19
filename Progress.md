@@ -5,3 +5,7 @@
 [Rutger Farry](https://github.com/iOS-Capstone/Problem-Statement/wiki/Week-1-Blog-Rutger-Farry)
 
 [Michael Lee](https://github.com/iOS-Capstone/Problem-Statement/wiki/Week-1-Michael-Lee)
+
+## Week 2 (October 21, 2016)
+
+[Brandon Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-2-Blog-Brandon-Lee)
