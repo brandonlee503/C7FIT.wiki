@@ -9,6 +9,7 @@
 
 * Visited eBay Portland in person to discuss details and iron out plans.
 * Got a clearer idea of what is required by the clients in terms of app functionality and features.
+* Created a [resources](https://github.com/iOS-Capstone/C7-Fit/wiki/Resources) page with useful links.
 * Received back Problem Statement, will update and turn in by Monday.
 
 ### Plans
