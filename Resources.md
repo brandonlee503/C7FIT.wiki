@@ -8,3 +8,9 @@ A list of useful links and resources.
 
 * https://developers.mindbodyonline.com/Documentation/GettingStarted
 * https://developers.mindbodyonline.com/Resources/FAQs
+
+### iOS
+
+* https://developer.apple.com/library/content/documentation/Miscellaneous/Conceptual/iPhoneOSTechOverview/Introduction/Introduction.html#//apple_ref/doc/uid/TP40007898-CH1-SW1
+* https://github.com/codepath/ios_guides/wiki
+* http://codekit.com/
