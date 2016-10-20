@@ -1,3 +1,5 @@
+A list of useful links and resources.
+
 ### Club Seven Fitness
 
 * http://www.clubsevenfitness.com/
