@@ -9,3 +9,5 @@
 ## Week 2 (October 21, 2016)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-2-Blog-Brandon-Lee)
+
+[Michael Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-2-Michael-Lee)
