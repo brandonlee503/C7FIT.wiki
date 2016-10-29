@@ -16,6 +16,5 @@
 ### Plans
 
 * Develop Sketch designs from wireframes
-* Sit down with team and discuss higher level app architecture.
-* Create Sketch mockup design of app.
+* Layout more architecture/design
 * Continue reading up on iOS.
