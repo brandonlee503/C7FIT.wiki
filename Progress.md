@@ -15,3 +15,5 @@
 ## Week 3 (October 28, 2016)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-3-Blog-Brandon-Lee)
+
+[Michael Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-3-Michael-Lee)
