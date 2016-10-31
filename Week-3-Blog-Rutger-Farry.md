@@ -1,0 +1,5 @@
+# 10/28/16
+
+We're getting into the thick of midterm season, which I think has everyone a little stretched. Most of our efforts this week were focused on getting our Requirements Document written and our Problem Statement revised. Working on the requirements document actually encouraged us to get some useful work done on designing our application architecture, however. I'm excited that we finally started drilling down into this and am excited to explore some of the decisions we made in the area of functional reactive programming and unidirectional dataflow in Swift.
+
+The team has additionally been looking into where we want the UI design to go, but it hasn't progressed much beyond high-level discussions and looking at design inspirations. Hopefully as midterms start to wind down we can start laying down the foundation of the app.
