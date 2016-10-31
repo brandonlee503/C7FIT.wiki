@@ -1,0 +1,5 @@
+# 10/21/16
+
+The highlight of this week was traveling to Portland and visiting the people at eBay's office that we'd be working with. We had a good high-level talk about the app's purpose and later drilled down into the specific requirements, with a more extensive functional requirements doc promised soon. 
+
+I now feel like we're nearing the level of confidence in the app's direction that we'll be able to start coding soon. The next steps we take are mostly to improve the quality of the code we write. Things like setting up continuous integration and developing UI redlines to create consistent expectations across team members and to ensure that those expectations are met. We will probably be focusing on this, along with writing / revising the class's homework documents before moving on to code.
