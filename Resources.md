@@ -16,3 +16,4 @@ A list of useful links and resources.
 * https://developer.apple.com/library/content/documentation/EventHandling/Conceptual/EventHandlingiPhoneOS/Introduction/Introduction.html#//apple_ref/doc/uid/TP40009541-CH1-SW1
 * https://github.com/codepath/ios_guides/wiki
 * http://codekit.com/
+* http://webindream.com/soap-with-swift/
