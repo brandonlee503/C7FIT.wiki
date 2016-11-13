@@ -31,3 +31,5 @@
 ## Week 5 (November 11, 2016)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-5-Blog-Brandon-Lee)
+
+[Michael Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-5-Michael-Lee)
