@@ -4,13 +4,13 @@
 
 [Rutger Farry](https://github.com/iOS-Capstone/Problem-Statement/wiki/Week-1-Blog-Rutger-Farry)
 
-[Michael Lee](https://github.com/iOS-Capstone/Problem-Statement/wiki/Week-1-Michael-Lee)
+[Michael Lee](https://github.com/iOS-Capstone/Problem-Statement/wiki/Week-1-Blog-Michael-Lee)
 
 ## Week 2 (October 21, 2016)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-2-Blog-Brandon-Lee)
 
-[Michael Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-2-Michael-Lee)
+[Michael Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-2-Blog-Michael-Lee)
 
 [Rutger Farry](https://github.com/iOS-Capstone/C7FIT/wiki/Week-2-Blog-Rutger-Farry)
 
@@ -18,6 +18,14 @@
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-3-Blog-Brandon-Lee)
 
-[Michael Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-3-Michael-Lee)
+[Michael Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-3-Blog-Michael-Lee)
 
 [Rutger Farry](https://github.com/iOS-Capstone/C7FIT/wiki/Week-3-Blog-Rutger-Farry)
+
+## Week 4 (November 4, 2016)
+
+[Brandon Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-4-Blog-Brandon-Lee)
+
+## Week 5 (November 11, 2016)
+
+[Brandon Lee](https://github.com/iOS-Capstone/C7-Fit/wiki/Week-5-Blog-Brandon-Lee)
