@@ -8,6 +8,7 @@
 ### Progress
 
 * Met together as students and laid out design for what we wanted to do with the document.
+* Got initial sketch designs implemented and sent to client.
 
 ### Plans
 
