@@ -1,9 +1,9 @@
-# 11/21/16
+# 11/4/16
 
 ### Problems
 
-* Busy week for both students and clients. Was not able to obtain feedback on initial sketch designs.
-* Technology Review and Implementation Plan seldom planned or started at this time.
+* Design and functionality is a bit broad at this time.
+* Client wanted to obtain first draft of design in Sketch.
 
 ### Progress
 
@@ -12,5 +12,5 @@
 
 ### Plans
 
-* Write Technology Review and Implementation Plan
+* Plan and write Technology Review and Implementation Plan
 * Continue reading up on iOS.
