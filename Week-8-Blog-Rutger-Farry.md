@@ -1,0 +1,2 @@
+# 12/2/16
+This week we worked on our design document along with the myriad of other homeworks we had assigned. We ended up writing quite a lot and turned it in Friday morning. We're looking forward to using the lack of homework over Christmas break to start working on the app.
