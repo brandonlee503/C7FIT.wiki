@@ -38,10 +38,13 @@
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-6-Blog-Brandon-Lee)
 
+[Michael Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-6-Michael-Lee)
+
 ## Week 7 (November 25, 2016)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-7-Blog-Brandon-Lee)
 
+[Michael Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-7-Michael-Lee)
 ## Week 8 (December 2, 2016)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-8-Blog-Brandon-Lee)
