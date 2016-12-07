@@ -1,0 +1,2 @@
+#11/4/16
+Progress is coming along well on the design and I feel that we have a very solid foundation to move forward on. We've written several design documents planning out the different stages of our implementation and have considered how to construct the different components of our app and how they will interact. With midterms winding down for me, I'm looking forward to starting to implement the app.
