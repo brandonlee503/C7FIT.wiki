@@ -1,0 +1,4 @@
+# 11/11/16
+We've started work on another document – a technology review to further explore possible implementation plans for the components that make up our app and to choose the best option. In my opinion, the best way to do this is to just start writing something with that library / architecture. The time constraints for the document make it impossible to do this effectively however, so we are just reading blog posts and software documentation from Apple instead.
+
+Both us and our sponsors are excited for us to begin implementing our app, but most our work has gone into writing our documents however.
