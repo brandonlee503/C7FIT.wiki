@@ -53,3 +53,11 @@
 ## Week 10 (January 20, 2017)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-10-Blog-Brandon-Lee)
+
+## Week 11 (January 27, 2017)
+
+[Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-11-Blog-Brandon-Lee)
+
+## Week 12 (February 3, 2017)
+
+[Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-12-Blog-Brandon-Lee)
