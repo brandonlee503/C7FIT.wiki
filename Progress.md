@@ -61,3 +61,7 @@
 ## Week 12 (February 3, 2017)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-12-Blog-Brandon-Lee)
+
+## Week 13 (February 10, 2017)
+
+[Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-13-Blog-Brandon-Lee)
