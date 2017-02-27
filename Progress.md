@@ -69,3 +69,7 @@
 ## Week 14 (February 17, 2017)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-14-Blog-Brandon-Lee)
+
+## Week 15 (February 24, 2017)
+
+[Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-15-Blog-Brandon-Lee)
