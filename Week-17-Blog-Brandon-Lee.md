@@ -3,7 +3,6 @@
 ### Problems
 
 * eBay data manager class is causing errors
-*
 
 ### Progress
 
