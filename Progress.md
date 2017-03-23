@@ -85,3 +85,7 @@
 ## Week 18 (March 17, 2017)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-18-Blog-Brandon-Lee)
+
+## Week 19 (March 24, 2017)
+
+[Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-19-Blog-Brandon-Lee)
