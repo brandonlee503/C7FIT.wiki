@@ -93,3 +93,7 @@
 ## Week 20 (April 7, 2017)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-20-Blog-Brandon-Lee)
+
+## Week 21 (April 14, 2017)
+
+[Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-21-Blog-Brandon-Lee)
