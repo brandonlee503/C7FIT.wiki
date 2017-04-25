@@ -100,4 +100,6 @@
 
 ## Week 22 (April 21, 2017)
 
-[Michael Lee](https://github.com/iOS-Capstone/C7FIT/wiki/4-21-17)
+[Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-22-Blog-Brandon-Lee)
+
+[Michael Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-22-Blog-Michael-Lee)
