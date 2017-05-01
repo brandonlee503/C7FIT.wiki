@@ -106,4 +106,6 @@
 
 ## Week 23 (April 28, 2017)
 
+[Michael Lee]()
+
 [Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-23-Blog-Brandon-Lee)
