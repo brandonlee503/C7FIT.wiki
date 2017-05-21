@@ -121,3 +121,5 @@
 ## Week 26 (May 19, 2017)
 
 [Brandon Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-26-Blog-Brandon-Lee)
+
+[Michael Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Week-26-May-19-2017-Michael-Lee)
