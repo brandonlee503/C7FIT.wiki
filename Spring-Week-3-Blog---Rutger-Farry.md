@@ -1,1 +1,1 @@
-I've been pretty busy with the collegiate bike season and didn't get much done this week. 🚲
+Still have an ear infection and have been taking it easy. Not much progress.
