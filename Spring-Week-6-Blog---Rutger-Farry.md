@@ -1,0 +1,1 @@
+This week was a lot more chill, but still had a bit to do. Made everything about the app was pretty and ready for our midterm report / expo. Made the midterm report and video.
