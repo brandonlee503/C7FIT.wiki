@@ -1,0 +1,1 @@
+This week I did some work on adding the trainer cell to the home screen. Now tapping on the trainer cell will open a list of trainers, but the list is kinda ugly and stretches images weird. Will probably work on that next week.
