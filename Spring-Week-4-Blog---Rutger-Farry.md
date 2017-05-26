@@ -1,0 +1,1 @@
+Ear infection is abating and I'm starting to feel like a human again. Worked a lot on a React Native side project during my illness but not too much on the app. This week I finished up the home screen for the most part though and merged my UI branch that cleans up the colors in the navbar and other areas.
