@@ -127,3 +127,5 @@
 ## Week 27 Final Post (May 26, 2017)
 
 [Michael Lee](https://github.com/iOS-Capstone/C7FIT/wiki/Spring-Final-Blog-Post-Michael-Lee-5-26-17)
+
+[Rutger Farry](https://github.com/iOS-Capstone/C7FIT/wiki/Spring-Week-7-Blog---Rutger-Farry)
